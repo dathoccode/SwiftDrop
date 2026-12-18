@@ -1,0 +1,6 @@
+@SwiftDrop.Api_HostAddress = http://localhost:5074
+
+GET {{SwiftDrop.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
